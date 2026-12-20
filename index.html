@@ -425,18 +425,17 @@
             <input type="text" id="inputNim" placeholder="Contoh: 2026-D" />
           </div>
         </div>
-
         <div class="field-row">
           <div class="field">
             <label for="selectMode">Mode Pengerjaan</label>
-            <select id="selectMode">
+            <select id="selectMode" disabled>
               <option value="latihan">Mode Latihan (bebas, tanpa pengawasan tab)</option>
-              <option value="simulasi">Mode Simulasi Ujian (peringatan pindah tab)</option>
+              <option value="simulasi" selected>Mode Simulasi Ujian (peringatan pindah tab)</option>
             </select>
           </div>
           <div class="field">
             <label for="inputDuration">Durasi (menit)</label>
-            <input type="number" id="inputDuration" min="5" max="180" value="60" />
+            <input type="number" id="inputDuration" min="5" max="180" value="60" disabled />
           </div>
         </div>
       <div class="toggle-list hidden">
